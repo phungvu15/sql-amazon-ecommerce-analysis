@@ -1,7 +1,6 @@
 # E-commerce Delivery & Customer Analysis
 
-
-[amazon e-commerce.sql](https://github.com/user-attachments/files/36856015/amazon.e-commerce.sql)
+![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
 
 
 **SQL analysis of 99K e-commerce orders: how late deliveries hurt reviews, where delivery fails, and how many customers come back.**
@@ -66,7 +65,7 @@ sql-olist-ecommerce-analysis/
 
 ## How to use
 1. Download the dataset from the link above (or use the files in `data/`).
-2. Run the files in `[amazon e-commerce.sql](https://github.com/user-attachments/files/36855993/amazon.e-commerce.sql)` in order in MySQL Order status mix
+2. Run the files in `sql` in order in MySQL Order status mix
 
 	
 
